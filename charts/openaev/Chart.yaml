@@ -34,11 +34,11 @@ annotations:
       url: https://github.com/devops-ia/helm-openaev/issues
 dependencies:
   - name: rustfs
-    version: 1.0.6
+    version: 1.0.7
     repository: https://charts.rustfs.com
     condition: rustfs.enabled
   - name: opensearch
-    version: 3.10.0
+    version: 3.11.0
     repository: https://opensearch-project.github.io/helm-charts/
     condition: opensearch.enabled
   - name: postgresql
