@@ -34,7 +34,7 @@ annotations:
       url: https://github.com/devops-ia/helm-openaev/issues
 dependencies:
   - name: rustfs
-    version: 1.0.7
+    version: 1.1.0
     repository: https://charts.rustfs.com
     condition: rustfs.enabled
   - name: opensearch
