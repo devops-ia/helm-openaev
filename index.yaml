@@ -12,6 +12,62 @@ entries:
         - name: support
           url: https://github.com/devops-ia/helm-openaev/issues
     apiVersion: v2
+    appVersion: 3.261221.0
+    created: "2026-12-22T04:44:17.060597215Z"
+    dependencies:
+    - condition: rustfs.enabled
+      name: rustfs
+      repository: https://charts.rustfs.com
+      version: 1.1.0
+    - condition: opensearch.enabled
+      name: opensearch
+      repository: https://opensearch-project.github.io/helm-charts/
+      version: 3.11.0
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: oci://registry-1.docker.io/bitnamicharts
+      version: 16.7.27
+    - condition: rabbitmq.enabled
+      name: rabbitmq
+      repository: oci://registry-1.docker.io/bitnamicharts
+      version: 16.0.14
+    description: A Helm chart to deploy the OpenAEV adversarial exposure validation
+      platform
+    digest: 5b39050ae573b5afbe419cc3028be5b0f76eda417433df29a7915441666b80ba
+    home: https://www.filigran.io/en/solutions/products/openaev/
+    icon: https://raw.githubusercontent.com/OpenAEV-Platform/docs/f4ca064020d75f4cf6776ab6825c9cb0ae25f03e/docs/assets/images/favicon.png
+    keywords:
+    - openaev
+    - cybersecurity
+    - purple-team
+    - attack-simulation
+    - breach-simulator
+    - threat
+    - analysis
+    kubeVersion: '>=1.23.0-0'
+    maintainers:
+    - email: hello@ialejandro.rocks
+      name: ialejandro
+      url: https://ialejandro.rocks
+    name: openaev
+    sources:
+    - https://github.com/devops-ia/helm-openaev
+    - https://github.com/OpenAEV-Platform/openaev
+    type: application
+    urls:
+    - https://github.com/devops-ia/helm-openaev/releases/download/v3.0.13/openaev-3.0.13.tgz
+    version: 3.0.13
+  - annotations:
+      artifacthub.io/category: security
+      artifacthub.io/license: MIT
+      artifacthub.io/links: |
+        - name: Documentation
+          url: https://docs.openaev.io
+        - name: source
+          url: https://github.com/devops-ia/helm-openaev
+        - name: support
+          url: https://github.com/devops-ia/helm-openaev/issues
+    apiVersion: v2
     appVersion: 3.261216.0
     created: "2026-12-21T04:29:02.237714789Z"
     dependencies:
@@ -9697,4 +9753,4 @@ entries:
     urls:
     - https://github.com/devops-ia/helm-openbas/releases/download/v1.0.0/openbas-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-21T04:29:02.238108015Z"
+generated: "2026-12-22T04:44:17.060912989Z"
