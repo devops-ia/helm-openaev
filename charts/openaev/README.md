@@ -4,7 +4,7 @@ A Helm chart to deploy the OpenAEV adversarial exposure validation platform
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | ialejandro | <hello@ialejandro.rocks> | <https://ialejandro.rocks> |
 
